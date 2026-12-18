@@ -78,7 +78,7 @@ Estados aparecem como texto ou pequeno marcador sólido, sobre fundo neutro. Nun
 | Estado | Cor |
 | --- | --- |
 | No ar | `#37704F` |
-| Em desenvolvimento | `#875C0C` |
+| Em desenvolvimento e Em revisão | `#875C0C` |
 | Estudo | `#3F6F9F` |
 | Arquivado | `--ink-3` |
 

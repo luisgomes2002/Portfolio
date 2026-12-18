@@ -1,6 +1,6 @@
 import { catKey, isLanguage, platformKey, projectTitle, statusKey, yearsLabel } from "../content";
 import {
-  ArrowUpRight, Book, Briefcase, FileCheck, Globe, Monitor, Puzzle, Smartphone, User, Users,
+  ArrowUpRight, Book, Briefcase, FileCheck, GitHub, Globe, Monitor, Puzzle, Smartphone, User, Users,
 } from "./Icons";
 
 const TYPE_ICONS = {
@@ -8,6 +8,7 @@ const TYPE_ICONS = {
   personal: User,
   group: Users,
   freelance: FileCheck,
+  opensource: GitHub,
   study: Book,
 };
 
@@ -56,7 +57,7 @@ export const CaseLinks = ({ project, t }) => (
   <p className="case-links">
     {project.site && (
       <a href={project.site} target="_blank" rel="noreferrer">
-        {t.visitSite}
+        {t[project.siteKey ?? "visitSite"]}
         <ArrowUpRight size={14} />
       </a>
     )}
@@ -120,7 +121,7 @@ export const CaseHeading = ({ project, num, t, as: Tag = "h3", id }) => (
 const Frame = ({ project, t, onOpen }) => {
   const src = project.slides[0];
   return (
-    <div className="frame">
+    <div className={`frame ${project.fit ? `fit-${project.fit}` : ""}`}>
       <div className="frame-bar" aria-hidden>
         <span className="frame-dots" aria-hidden>
           <span />

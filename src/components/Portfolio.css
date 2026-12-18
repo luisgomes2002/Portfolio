@@ -602,6 +602,16 @@ a {
   object-position: top center;
   transition: transform 280ms var(--ease);
 }
+/* Imagem que não é print (ex.: logo): aparece inteira, sobre branco. */
+.fit-contain .frame-shot {
+  background: var(--card);
+}
+/* "phone": print vertical de celular, inteira sobre o fundo neutro. */
+.fit-phone .frame-shot img,
+.fit-contain .frame-shot img {
+  object-fit: contain;
+  object-position: center;
+}
 .frame-shot:hover img {
   transform: scale(1.015);
 }
@@ -793,6 +803,8 @@ a {
 .status-live::before { background: var(--ok); }
 .status-development { color: var(--warn); }
 .status-development::before { background: var(--warn); }
+.status-review { color: var(--warn); }
+.status-review::before { background: var(--warn); }
 .status-study { color: var(--info); }
 .status-study::before { background: var(--info); }
 
