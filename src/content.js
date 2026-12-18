@@ -13,7 +13,7 @@ export const resumes = [
   { code: "JP", file: resumeJp },
 ];
 
-export const categories = ["work", "personal", "group", "freelance", "study"];
+export const categories = ["work", "personal", "group", "freelance", "opensource", "study"];
 
 // Onde o projeto roda; cada uma vira uma tag no card.
 export const platformKey = (p) => `plat${p[0].toUpperCase()}${p.slice(1)}`;
@@ -106,6 +106,8 @@ const projectList = [
       "Cloudflare Workers", "Tailwind CSS",
     ],
     stack: ["Zustand", "dnd kit", "D3", "xterm.js", "MCP", "Vitest", "Jest"],
+    site: "https://github.com/luisgomes2002/Sagyou/releases",
+    siteKey: "download",
     repo: "https://github.com/luisgomes2002/Sagyou",
   },
   {
@@ -169,6 +171,7 @@ const projectList = [
     years: [2024, 2025],
     descKey: "pdesc18",
     roleKey: "roleAuth",
+    fit: "phone",
     tech: [
       "TypeScript", "React Native", "Expo", "Node.js", "Fastify", "Prisma", "PostgreSQL",
     ],
@@ -223,6 +226,44 @@ const projectList = [
     private: true,
   },
   {
+    id: "sakura-nene",
+    title: "Sakura Nene",
+    category: "personal",
+    status: "development",
+    years: [2024, null],
+    descKey: "pdesc20",
+    roleKey: "roleSoloDev",
+    tech: ["Rust", "SQLite", "Docker"],
+    stack: ["Poise", "SQLx", "Tokio", "Discord API"],
+    repo: "https://github.com/luisgomes2002/Sakura-Nene",
+  },
+  {
+    id: "find-jobs",
+    title: "find-jobs",
+    category: "personal",
+    status: "live",
+    years: [2026, null],
+    descKey: "pdesc21",
+    roleKey: "roleSoloDev",
+    tech: ["Rust"],
+    stack: ["GitHub Actions", "Claude Code CLI", "Brave Search API"],
+    private: true,
+  },
+  {
+    id: "xkairo64",
+    platforms: ["desktop"],
+    title: "xKairo64",
+    category: "personal",
+    status: "development",
+    years: [2026, null],
+    descKey: "pdesc22",
+    roleKey: "roleSoloDev",
+    fit: "contain",
+    tech: ["Rust"],
+    stack: ["ARM64", "GPUI"],
+    repo: "https://github.com/luisgomes2002/xKairo64",
+  },
+  {
     id: "aniboard",
     platforms: ["web"],
     team: 4,
@@ -248,6 +289,20 @@ const projectList = [
     tech: ["JavaScript", "React"],
     stack: ["Vite", "CSS"],
     site: "https://trifaseenergiasolar.com/",
+  },
+  {
+    id: "anki",
+    platforms: ["desktop"],
+    title: "Anki",
+    category: "opensource",
+    status: "review",
+    years: [2026, 2026],
+    descKey: "pdesc23",
+    roleKey: "roleAnki",
+    tech: ["TypeScript"],
+    stack: ["D3", "Vitest"],
+    site: "https://github.com/ankitects/anki/pull/6123",
+    siteKey: "viewPr",
   },
   {
     id: "tsunagi",
@@ -305,7 +360,7 @@ export const projects = projectList.map((p) => ({
 }));
 
 // Linguagens aparecem primeiro e com mais peso na linha de stack.
-const LANGUAGES = ["TypeScript", "JavaScript", "Java", "C++", "C#", "Python"];
+const LANGUAGES = ["TypeScript", "JavaScript", "Java", "Rust", "C++", "C#", "Python"];
 export const isLanguage = (name) => LANGUAGES.includes(name);
 
 // Opções do filtro, das mais usadas para as menos usadas: todas as linguagens
@@ -330,6 +385,7 @@ export const skillGroups = [
       ["devicon-nodejs-plain", "Node.js"],
       ["devicon-express-original", "Express"],
       ["devicon-prisma-original", "Prisma"],
+      ["devicon-apachekafka-original", "Kafka"],
     ],
   },
   {
@@ -357,6 +413,8 @@ export const skillGroups = [
       ["devicon-docker-plain", "Docker"],
       ["devicon-nginx-original", "NGINX"],
       ["devicon-git-plain", "Git"],
+      ["devicon-rust-original", "Rust"],
+      ["devicon-python-plain", "Python"],
       ["devicon-cplusplus-plain", "C++"],
       ["devicon-csharp-plain", "C#"],
       ["devicon-unity-plain", "Unity"],
@@ -372,6 +430,7 @@ export const i18nJson = {
     catGroupDesc: "Feitos em equipe com amigos.",
     catFreelanceDesc: "Entregues para clientes.",
     catStudyDesc: "Feitos para aprender uma tecnologia a fundo.",
+    catOpensourceDesc: "Contribuições em projetos de outras pessoas.",
     badge: "Luis Gomes · desenvolvedor fullstack",
     heroPre: "Transformo problemas reais em ",
     heroHl: "software em produção",
@@ -401,6 +460,8 @@ export const i18nJson = {
     navProjects: "Projetos",
     navStack: "Stack",
     visitSite: "Ver site",
+    download: "Baixar",
+    viewPr: "Ver PR",
     viewCode: "Código",
     privateRepo: "Código privado",
     close: "Fechar",
@@ -412,11 +473,13 @@ export const i18nJson = {
     statusDevelopment: "Em desenvolvimento",
     statusArchived: "Arquivado",
     statusStudy: "Estudo",
+    statusReview: "Em revisão",
     catWork: "Profissional",
     catPersonal: "Pessoal",
     catGroup: "Em grupo",
     catFreelance: "Freelancer",
     catStudy: "Estudo",
+    catOpensource: "Código aberto",
     platWeb: "Web",
     platDesktop: "Desktop",
     platMobile: "Mobile",
@@ -433,6 +496,8 @@ export const i18nJson = {
     titleConfidential: "Projeto confidencial",
     roleLostHeaven: "Projeto individual: primeiro jogo da Lost Heaven, publisher independente que estou criando.",
     roleSolo: "Projeto individual, do planejamento à publicação.",
+    roleSoloDev: "Projeto individual.",
+    roleAnki: "Abri o PR no repositório oficial e aguardo a revisão.",
     roleFreelance: "Freelance individual, do desenvolvimento à entrega.",
     roleMurasaki:
       "Projeto individual: front-end em React, API em Spring Boot, extensão do Chrome, infraestrutura e monitoramento.",
@@ -448,7 +513,7 @@ export const i18nJson = {
     pdesc7:
       "Sistema desktop de gestão hoteleira com módulos de reservas, quartos, hóspedes, relatórios e auditoria.",
     pdesc8:
-      "Espaço pessoal com tarefas, hábitos, metas e finanças, com app desktop e mobile sincronizados. Roda agentes de código (Claude Code, Codex) em worktrees isoladas, com acesso aos dados via MCP e memória persistente entre sessões.",
+      "Espaço de trabalho pessoal com tarefas, hábitos, metas, finanças, notas, canvas, grafo e arquivos, no computador e no Android. Os dados ficam no seu aparelho e a sincronização é opcional e cifrada. Roda agentes de código (Claude Code, Codex, OpenCode) em worktrees isoladas, com acesso aos dados via MCP e memória persistente entre sessões.",
     pdesc9:
       "Projeto sob sigilo. A API usa CQRS com event sourcing: o Postgres guarda os eventos, o Debezium os publica no Kafka e um worker monta as telas de leitura no MongoDB, enquanto um job noturno carrega o ClickHouse para as análises. Web administrativa e app mobile que funciona offline.",
     pdesc10:
@@ -469,6 +534,14 @@ export const i18nJson = {
       "Autenticação centralizada do ecossistema ZTHA: app mobile com 2FA (TOTP), biometria e leitura de QR Code, e API com JWT e verificação de e-mail.",
     pdesc19:
       "Computador de 8 bits que montei do zero no Logisim, a partir de portas lógicas: ALU com soma e subtração, registradores, RAM e CPU.",
+    pdesc20:
+      "Bot de Discord para a equipe do Murasaki Languages: pedidos entre áreas, comunicados com confirmação de leitura, reuniões e lembretes.",
+    pdesc21:
+      "Coletor diário de vagas de desenvolvedor júnior e pleno em seis fontes: filtra, remove duplicadas, avalia com IA e gera cartões para o Sagyou.",
+    pdesc22:
+      "Emulador de iOS para Windows, em construção: já interpreta algumas instruções ARM64, no terminal ou numa janela de depuração, e ainda não roda apps.",
+    pdesc23:
+      "Correção nos gráficos de estatísticas do Anki, o app de flashcards: barras do primeiro ou do último dia sumiam, mesmo com os cartões contados no total.",
   },
   en: {
     teamOf: "{n} people",
@@ -477,6 +550,7 @@ export const i18nJson = {
     catGroupDesc: "Built as a team with friends.",
     catFreelanceDesc: "Delivered to clients.",
     catStudyDesc: "Built to learn a technology in depth.",
+    catOpensourceDesc: "Contributions to other people's projects.",
     badge: "Luis Gomes · fullstack developer",
     heroPre: "I turn real problems into ",
     heroHl: "software in production",
@@ -506,6 +580,8 @@ export const i18nJson = {
     navProjects: "Projects",
     navStack: "Stack",
     visitSite: "Visit site",
+    download: "Download",
+    viewPr: "View PR",
     viewCode: "Code",
     privateRepo: "Private code",
     close: "Close",
@@ -517,11 +593,13 @@ export const i18nJson = {
     statusDevelopment: "In development",
     statusArchived: "Archived",
     statusStudy: "Study",
+    statusReview: "In review",
     catWork: "Professional",
     catPersonal: "Personal",
     catGroup: "Group",
     catFreelance: "Freelance",
     catStudy: "Study",
+    catOpensource: "Open source",
     platWeb: "Web",
     platDesktop: "Desktop",
     platMobile: "Mobile",
@@ -538,6 +616,8 @@ export const i18nJson = {
     titleConfidential: "Confidential project",
     roleLostHeaven: "Solo project: the first game from Lost Heaven, the indie publisher I'm starting.",
     roleSolo: "Solo project, from planning to release.",
+    roleSoloDev: "Solo project.",
+    roleAnki: "I opened the PR on the official repository and it is awaiting review.",
     roleFreelance: "Solo freelance work, from development to delivery.",
     roleMurasaki:
       "Solo project: React front end, Spring Boot API, Chrome extension, infrastructure and monitoring.",
@@ -553,7 +633,7 @@ export const i18nJson = {
     pdesc7:
       "Desktop hotel management system with modules for reservations, rooms, guests, reports and audit.",
     pdesc8:
-      "Personal workspace for tasks, habits, goals and finances, with synced desktop and mobile apps. Runs coding agents (Claude Code, Codex) in isolated worktrees, with data access via MCP and persistent memory across sessions.",
+      "Personal workspace with tasks, habits, goals, finances, notes, canvas, graph and files, on desktop and Android. Your data stays on your device, and sync is optional and encrypted. Runs coding agents (Claude Code, Codex, OpenCode) in isolated worktrees, with data access via MCP and persistent memory across sessions.",
     pdesc9:
       "Under NDA. The API uses CQRS with event sourcing: Postgres stores the events, Debezium publishes them to Kafka and a worker builds the read views in MongoDB, while a nightly job loads ClickHouse for analytics. Admin web app and an offline-capable mobile app.",
     pdesc10:
@@ -574,6 +654,14 @@ export const i18nJson = {
       "Centralized authentication for the ZTHA ecosystem: mobile app with 2FA (TOTP), biometrics and QR Code scanning, plus an API with JWT and email verification.",
     pdesc19:
       "An 8-bit computer I built from scratch in Logisim, starting from logic gates: an ALU with add and subtract, registers, RAM and a CPU.",
+    pdesc20:
+      "Discord bot for the Murasaki Languages team: requests between areas, announcements with read receipts, meetings and reminders.",
+    pdesc21:
+      "Daily collector of junior and mid-level developer jobs from six sources: filters, removes duplicates, scores them with AI and creates cards for Sagyou.",
+    pdesc22:
+      "iOS emulator for Windows, under construction: it already interprets a few ARM64 instructions, in the terminal or in a debugger window, and does not run apps yet.",
+    pdesc23:
+      "A fix to the statistics graphs of Anki, the flashcard app: bars for the first or last day went missing, although their cards were counted in the totals.",
   },
   jp: {
     teamOf: "{n}人",
@@ -582,6 +670,7 @@ export const i18nJson = {
     catGroupDesc: "友人とチームで開発したもの。",
     catFreelanceDesc: "クライアントに納品したもの。",
     catStudyDesc: "技術を深く学ぶためにつくったもの。",
+    catOpensourceDesc: "他の人のプロジェクトへの貢献。",
     badge: "Luis Gomes · フルスタック開発者",
     heroPre: "現実の課題を",
     heroHl: "本番で動くソフトウェア",
@@ -611,6 +700,8 @@ export const i18nJson = {
     navProjects: "プロジェクト",
     navStack: "スキル",
     visitSite: "サイトを見る",
+    download: "ダウンロード",
+    viewPr: "PRを見る",
     viewCode: "コード",
     privateRepo: "非公開コード",
     close: "閉じる",
@@ -622,11 +713,13 @@ export const i18nJson = {
     statusDevelopment: "開発中",
     statusArchived: "アーカイブ済み",
     statusStudy: "学習",
+    statusReview: "レビュー中",
     catWork: "業務",
     catPersonal: "個人",
     catGroup: "グループ",
     catFreelance: "フリーランス",
     catStudy: "学習",
+    catOpensource: "オープンソース",
     platWeb: "Web",
     platDesktop: "デスクトップ",
     platMobile: "モバイル",
@@ -643,6 +736,8 @@ export const i18nJson = {
     titleConfidential: "非公開プロジェクト",
     roleLostHeaven: "個人プロジェクト：立ち上げ中のインディーパブリッシャー「Lost Heaven」の第1作。",
     roleSolo: "個人プロジェクト。企画から公開まで担当。",
+    roleSoloDev: "個人プロジェクト。",
+    roleAnki: "公式リポジトリにPRを送り、レビュー待ちです。",
     roleFreelance: "個人でのフリーランス案件。開発から納品まで担当。",
     roleMurasaki:
       "個人プロジェクト：ReactのフロントエンドとSpring BootのAPI、Chrome拡張機能、インフラ、監視まで担当。",
@@ -658,7 +753,7 @@ export const i18nJson = {
     pdesc7:
       "予約・客室・宿泊客・レポート・監査モジュールを備えたデスクトップホテル管理システム。",
     pdesc8:
-      "タスク・習慣・目標・家計を管理する個人用ワークスペース。デスクトップ版とモバイル版を同期。コーディングエージェント（Claude Code、Codex）を独立したworktreeで実行し、MCP経由のデータアクセスとセッションをまたぐ永続メモリを備える。",
+      "タスク・習慣・目標・家計・ノート・キャンバス・グラフ・ファイルをまとめた個人用ワークスペース。PCとAndroidに対応。データは手元の端末に保存され、同期は任意で暗号化されます。コーディングエージェント（Claude Code、Codex、OpenCode）を独立したworktreeで実行し、MCP経由のデータアクセスとセッションをまたぐ永続メモリを備えます。",
     pdesc9:
       "守秘義務のあるプロジェクト。APIはCQRSとイベントソーシングを採用：イベントをPostgresに保存し、DebeziumでKafkaへ配信、ワーカーがMongoDBに読み取り用ビューを構築。夜間ジョブでClickHouseに分析用データを投入。管理用Webアプリとオフライン対応のモバイルアプリ。",
     pdesc10:
@@ -679,5 +774,13 @@ export const i18nJson = {
       "ZTHAエコシステムの統合認証：2FA（TOTP）、生体認証、QRコード読み取りを備えたモバイルアプリと、JWT・メール認証対応のAPI。",
     pdesc19:
       "Logisimで論理ゲートからゼロから組み立てた8ビットコンピュータ：加減算ALU、レジスタ、RAM、CPU。",
+    pdesc20:
+      "Murasaki Languagesチーム向けのDiscordボット：担当間の依頼、既読確認つきのお知らせ、会議、リマインダー。",
+    pdesc21:
+      "ジュニア・ミドル向け開発職の求人を6つの情報源から毎日収集するツール。絞り込みと重複排除を行い、AIで評価してSagyou用のカードを作成します。",
+    pdesc22:
+      "開発中のWindows向けiOSエミュレータ。一部のARM64命令をターミナルやデバッグ画面で解釈できますが、アプリはまだ動きません。",
+    pdesc23:
+      "フラッシュカードアプリAnkiの統計グラフを修正。カードは合計に含まれるのに、最初や最後の日の棒が表示されない不具合を直しました。",
   },
 };
